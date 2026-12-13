@@ -4,16 +4,17 @@
 
 这里只锁仓库最外层的 `.env`。里面放的是测试用的颜色。
 
-## 1. 在这台电脑上送出代码和钥匙
+[查看测试记录](TEST.md) · [查看每次提交](https://github.com/UnderHear/test/commits/main/)
+
+## 1. 把钥匙送到服务器
 
 这台电脑已经配好了。在项目文件夹里打开 PowerShell，把下面的 `用户名@服务器地址` 换成你登录服务器时用的名字和地址。
 
 ```powershell
-git push -u origin main
 scp "$HOME\.git-crypt-keys\test.key" 用户名@服务器地址:~/test.key
 ```
 
-第一行把上锁的盒子送到 GitHub。第二行把钥匙单独送到服务器。**别把钥匙放进仓库，也别发给别人。**
+上锁的盒子已经在 GitHub 上了。上面这行命令单独发送钥匙。**别把钥匙放进仓库，也别发给别人。**
 
 ## 2. 第一次在服务器上开锁
 
